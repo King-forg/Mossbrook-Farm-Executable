@@ -5,6 +5,7 @@
 
 # Ignore Farm RPG completely, wherever it appears
 **/Farm RPG/
+**/EXE/
 
 # ==========================================
 # Godot 4+ & Godot 3.x
