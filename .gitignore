@@ -6,12 +6,14 @@
 # Ignore Farm RPG completely, wherever it appears
 **/Farm RPG/
 **/EXE/
+mossbrook.exe
+E:\GitHub\Mossbrook-Farm-Executable\v5\EXE\mossbrook.exe
 
 # ==========================================
 # Godot 4+ & Godot 3.x
 # ==========================================
 
-.exe
+
 .godot/
 **/.godot/
 .nomedia
